@@ -1,0 +1,13 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "AgencyDesk Skills — Freight Brokerage (free sample)",
+      "description": "Clerical freight brokerage skill matching a carrier invoice to the rate confirmation, bill of lading, and signed POD before payables review, from AgencyDesk Skills by L&M Consulting. Drafts only; requires qualified review.",
+      "skills": [
+        "carrier-invoice-pod-match"
+      ]
+    }
+  ]
+}
