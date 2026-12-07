@@ -110,6 +110,7 @@ This repository is licensed under the [MIT License](./LICENSE). Skills are provi
 | Property Management | Lease Abstract | [agencydesk-skills-property-management](https://github.com/LandrewConsulting/agencydesk-skills-property-management) | [skills.sh listing](https://skills.sh/LandrewConsulting/agencydesk-skills-property-management) |
 | Title & Escrow | Closing Disclosure Settlement Comparison | [agencydesk-skills-title-escrow](https://github.com/LandrewConsulting/agencydesk-skills-title-escrow) | [skills.sh listing](https://skills.sh/LandrewConsulting/agencydesk-skills-title-escrow) |
 | Freight Brokerage | Carrier Invoice POD Match | [agencydesk-skills-freight-brokerage](https://github.com/LandrewConsulting/agencydesk-skills-freight-brokerage) | [skills.sh listing](https://skills.sh/LandrewConsulting/agencydesk-skills-freight-brokerage) |
+| Funeral Home Back Office | Statement of Goods and Services Check | [agencydesk-skills-funeral-home](https://github.com/LandrewConsulting/agencydesk-skills-funeral-home) | [skills.sh listing](https://skills.sh/LandrewConsulting/agencydesk-skills-funeral-home) |
 | All AgencyDesk packs | Full skill store | [landmconsultinginc.com/ai-skills](https://landmconsultinginc.com/ai-skills/) | [AgencyDesk Skills Store](https://landmconsultinginc.com/ai-skills/) |
 
 Published by L&M Consulting.
